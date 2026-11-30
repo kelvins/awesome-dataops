@@ -119,6 +119,7 @@ A curated list of awesome DataOps tools.
 * [Deequ](https://github.com/awslabs/deequ) - A library built on top of Apache Spark for measuring data quality in large datasets.
 * [Great Expectations](https://greatexpectations.io) - A Python data validation framework that allows to test your data against datasets.
 * [JSON Schema](https://json-schema.org/) - A vocabulary that allows you to annotate and validate JSON documents.
+* [jsonl-flatten-pii-cli](https://github.com/hanzili/jsonl-flatten-pii-cli) - Zero-dependency Node.js CLI and library for flattening nested JSONL/NDJSON to RFC-4180 CSV, local PII redaction/SHA-256 hashing, and SQL DDL inference.
 * [SodaSQL](https://github.com/sodadata/soda-sql) - Data profiling, testing, and monitoring for SQL accessible data.
 
 ## Data Serialization
