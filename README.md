@@ -73,6 +73,7 @@ A curated list of awesome DataOps tools.
 * [CsvPath Framework](https://www.csvpath.org/) - Fills the preboarding gap between MFT and the data lake for delimited data files.
 * [Datanika](https://datanika.io) - Open-source ELT platform for ingestion, dbt transformations, and scheduling.
 * [Embulk](https://github.com/embulk/embulk) - A parallel bulk data loader that helps data transfer between various storages.
+* [Filament](https://github.com/galaxy-io/filament) - Open-source data replication engine written in Go with full, incremental and CDC replication, durable checkpoints and batch verification.
 * [Fluentd](https://github.com/fluent/fluentd) - Collects events from various data sources and writes them to files.
 * [Google PubSub](https://cloud.google.com/pubsub) - Ingest events for streaming into BigQuery, data lakes or operational databases.
 * [ingestr](https://github.com/bruin-data/ingestr) - A CLI tool to copy data between any databases with a single command.
