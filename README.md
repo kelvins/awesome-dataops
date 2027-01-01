@@ -273,6 +273,7 @@ A curated list of awesome DataOps tools.
 * [Apache Impala](https://github.com/apache/impala) - Lightning-fast, distributed SQL queries for petabytes of data.
 * [Dremio](https://www.dremio.com/) - Power high-performing BI dashboards and interactive analytics directly on data lake.
 * [Presto](https://github.com/prestodb/presto) - A distributed SQL query engine for big data.
+* [QueryFlux](https://github.com/lakeops-org/queryflux) - Open source SQL proxy that routes queries across Trino, DuckDB, StarRocks and other engines.
 * [Trino](https://github.com/trinodb/trino) - A fast distributed SQL query engine for big data analytics.
 
 ---
