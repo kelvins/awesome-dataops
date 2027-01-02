@@ -80,6 +80,7 @@ A curated list of awesome DataOps tools.
 * [OLake](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Kafka and more into Apache Iceberg.
 * [Pravega](https://github.com/pravega/pravega) - An open source distributed storage service implementing Streams.
 * [RabbitMQ](https://www.rabbitmq.com/) - One of the most popular open source message brokers.
+* [Rivet](https://github.com/rivet-lab/rivet) - CLI for resumable batch and CDC exports from databases to Parquet, with a manifest of row counts and checksums.
 
 ## Data Workflow
 
